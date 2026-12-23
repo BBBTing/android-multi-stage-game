@@ -1,0 +1,23 @@
+# Build & IDE & OS
+target/
+build/
+.gradle/
+*.class
+*.o
+*.exe
+local.properties
+nb-configuration.xml
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Large raw video assets
+app/src/main/res/raw/*.mp4

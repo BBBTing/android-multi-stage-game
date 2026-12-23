@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <VideoView
+            android:id="@+id/background_video"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ImageButton
+            android:id="@+id/arcle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:src="@drawable/mightymenu"
+            android:background="@drawable/transparent_background"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <ProgressBar
+                android:id="@+id/player_health_bar"
+                style="@style/RedProgressBar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="10"
+                android:progress="10" />
+
+            <ProgressBar
+                android:id="@+id/enemy_health_bar"
+                style="@style/RedProgressBar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginLeft="10dp"
+                android:max="10"
+                android:progress="10"
+                android:scaleX="-1" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvTimeSet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="100dp"
+            android:text="TimeSet"
+            android:gravity="center"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/enemy_image"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="140dp"
+            android:src="@drawable/xu_goma_guxu" />
+
+        <TextView
+            android:id="@+id/tvQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="350dp"
+            android:text="Question"
+            android:textSize="30dp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@color/black"/>
+
+        <LinearLayout
+            android:id="@+id/linearLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="400dp"
+            android:layout_gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/image_button1"
+                    android:layout_width="161dp"
+                    android:textSize="30dp"
+                    android:textStyle="bold"
+                    android:text="btn"
+                    android:layout_height="129dp" />
+
+                <Button
+                    android:id="@+id/image_button2"
+                    android:layout_width="161dp"
+                    android:layout_height="129dp"
+                    android:layout_marginLeft="25dp"
+                    android:text="btn"
+                    android:textSize="30dp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/image_button3"
+                    android:layout_width="161dp"
+                    android:layout_height="129dp"
+                    android:textSize="30dp"
+                    android:textStyle="bold"
+                    android:text="btn" />
+
+                <Button
+                    android:id="@+id/image_button4"
+                    android:layout_marginLeft="25dp"
+                    android:layout_width="161dp"
+                    android:layout_height="129dp"
+                    android:textSize="30dp"
+                    android:textStyle="bold"
+                    android:text="btn"/>
+            </LinearLayout>
+        </LinearLayout>
+        <VideoView
+            android:id="@+id/stagestart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="90dp" />
+        <VideoView
+            android:id="@+id/stageend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="90dp"
+            android:visibility="gone"/>
+
+    </FrameLayout>
+
+
+</LinearLayout>

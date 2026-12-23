@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RedProgressBar" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:progressBackgroundTint">@android:color/darker_gray</item>
+        <item name="android:progressTint">@android:color/holo_red_dark</item>
+        <item name="android:progress">50</item>
+        <item name="android:indeterminateTint">@android:color/holo_red_dark</item>
+        <item name="android:indeterminateTintMode">src_in</item>
+        <item name="android:minHeight">16dp</item>
+    </style>
+</resources>

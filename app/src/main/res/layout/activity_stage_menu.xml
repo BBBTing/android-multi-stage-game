@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="@color/black">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:srcCompat="@drawable/mighty" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/stageone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginTop="150dp"
+                android:background="@drawable/transparent_background"
+                android:onClick="ClickGrowing"
+                android:src="@drawable/stageone" />
+
+            <ImageButton
+                android:id="@+id/stagetwo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/transparent_background"
+                android:onClick="ClickMighty"
+                android:src="@drawable/stagetwo" />
+
+            <ImageButton
+                android:id="@+id/stagethree"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/transparent_background"
+                android:onClick="ClickDragon"
+                android:src="@drawable/stagethree" />
+
+            <ImageButton
+                android:id="@+id/stagefour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/transparent_background"
+                android:onClick="ClickPeagasus"
+                android:src="@drawable/stagefour" />
+
+            <ImageButton
+                android:id="@+id/stagefive"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/transparent_background"
+                android:onClick="ClickTitan"
+                android:src="@drawable/stagefive" />
+
+            <ImageButton
+                android:id="@+id/stagesix"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/transparent_background"
+                android:onClick="ClickUT"
+                android:src="@drawable/stagesix" />
+
+            <Button
+                android:id="@+id/btnback"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:onClick="ClickBack"
+                android:text="Back" />
+
+        </LinearLayout>
+
+
+
+    </FrameLayout>
+</LinearLayout>
